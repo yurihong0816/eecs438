@@ -1,4 +1,4 @@
-# UMich Virtual Optics Textbook and Lab
+# Virtual Optics Simulations
 
 An interactive optics companion built for EECS 438 at the University of Michigan: a 3D textbook that follows Pedrotti's *Introduction to Optics*, optics simulations, and pages that set the course's lab results beside simulation and theory.
 
