@@ -2,7 +2,7 @@
 
 An interactive optics companion built for EECS 438 at the University of Michigan: a 3D textbook that follows Pedrotti's *Introduction to Optics*, optics simulations, and pages that set the course's lab results beside simulation and theory.
 
-**Open the site:** https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/
+**Open the site:** https://yurihong0816.github.io/eecs438/
 
 ## What is in this repository
 
